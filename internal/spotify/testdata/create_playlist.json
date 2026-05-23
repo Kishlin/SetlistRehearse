@@ -1,0 +1,7 @@
+{
+  "id": "playlist-abc123",
+  "uri": "spotify:playlist:playlist-abc123",
+  "external_urls": {
+    "spotify": "https://open.spotify.com/playlist/playlist-abc123"
+  }
+}

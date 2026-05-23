@@ -1,0 +1,122 @@
+{
+  "type": "setlists",
+  "itemsPerPage": 20,
+  "page": 1,
+  "total": 3,
+  "setlist": [
+    {
+      "id": "abc111",
+      "versionId": "v1",
+      "eventDate": "18-05-2026",
+      "artist": {
+        "mbid": "a74b1b7f-71a5-4011-9441-d0b5e4122711",
+        "name": "Radiohead",
+        "sortName": "Radiohead",
+        "url": "https://www.setlist.fm/..."
+      },
+      "venue": {
+        "id": "v1",
+        "name": "O2 Arena",
+        "city": {
+          "id": "c1",
+          "name": "London",
+          "country": {"code": "GB", "name": "United Kingdom"}
+        },
+        "url": "https://www.setlist.fm/venue/..."
+      },
+      "tour": {"name": "Spring Tour 2026"},
+      "sets": {
+        "set": [
+          {
+            "song": [
+              {"name": "Intro Tape", "tape": true},
+              {"name": "Daydreaming"},
+              {"name": "Idioteque"},
+              {"name": "Paranoid Android"},
+              {"name": "Karma Police"},
+              {"name": "All I Need"}
+            ]
+          },
+          {
+            "encore": 1,
+            "song": [
+              {"name": "Creep"}
+            ]
+          }
+        ]
+      },
+      "info": "",
+      "url": "https://www.setlist.fm/setlist/abc111.html"
+    },
+    {
+      "id": "abc222",
+      "versionId": "v2",
+      "eventDate": "10-04-2026",
+      "artist": {
+        "mbid": "a74b1b7f-71a5-4011-9441-d0b5e4122711",
+        "name": "Radiohead",
+        "sortName": "Radiohead",
+        "url": "https://www.setlist.fm/..."
+      },
+      "venue": {
+        "id": "v2",
+        "name": "Madison Square Garden",
+        "city": {
+          "id": "c2",
+          "name": "New York",
+          "country": {"code": "US", "name": "United States"}
+        },
+        "url": "https://www.setlist.fm/venue/..."
+      },
+      "tour": {"name": "Spring Tour 2026"},
+      "sets": {
+        "set": [
+          {
+            "song": [
+              {"name": "Daydreaming"},
+              {"name": "Lucky"},
+              {"name": "Paranoid Android"},
+              {"name": "Karma Police"},
+              {"name": "Idioteque"}
+            ]
+          }
+        ]
+      },
+      "info": "",
+      "url": "https://www.setlist.fm/setlist/abc222.html"
+    },
+    {
+      "id": "abc333",
+      "versionId": "v3",
+      "eventDate": "15-08-2025",
+      "artist": {
+        "mbid": "a74b1b7f-71a5-4011-9441-d0b5e4122711",
+        "name": "Radiohead",
+        "sortName": "Radiohead",
+        "url": "https://www.setlist.fm/..."
+      },
+      "venue": {
+        "id": "v3",
+        "name": "Hyde Park",
+        "city": {
+          "id": "c3",
+          "name": "London",
+          "country": {"code": "GB", "name": "United Kingdom"}
+        },
+        "url": "https://www.setlist.fm/venue/..."
+      },
+      "sets": {
+        "set": [
+          {
+            "song": [
+              {"name": "Creep"},
+              {"name": "No Surprises"}
+            ]
+          }
+        ]
+      },
+      "info": "Short festival appearance",
+      "url": "https://www.setlist.fm/setlist/abc333.html"
+    }
+  ]
+}

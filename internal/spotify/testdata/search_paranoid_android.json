@@ -1,0 +1,32 @@
+{
+  "tracks": {
+    "items": [
+      {
+        "id": "6LgJvl0Xdtc73RJ1mmpotq",
+        "uri": "spotify:track:6LgJvl0Xdtc73RJ1mmpotq",
+        "name": "Paranoid Android",
+        "popularity": 75,
+        "album": {
+          "id": "alb1",
+          "name": "OK Computer",
+          "album_type": "album",
+          "artists": [{"id": "art1", "name": "Radiohead"}]
+        },
+        "artists": [{"id": "art1", "name": "Radiohead"}]
+      },
+      {
+        "id": "live-version-id",
+        "uri": "spotify:track:live-version-id",
+        "name": "Paranoid Android - Live at Glastonbury",
+        "popularity": 40,
+        "album": {
+          "id": "alb2",
+          "name": "I Might Be Wrong: Live Recordings",
+          "album_type": "live",
+          "artists": [{"id": "art1", "name": "Radiohead"}]
+        },
+        "artists": [{"id": "art1", "name": "Radiohead"}]
+      }
+    ]
+  }
+}
